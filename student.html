@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة المتعلم | مؤسسة سقراط التعليمية</title>
+  <style>
+    :root{--navy:#102a43;--blue:#1769aa;--gold:#d6a84f;--bg:#f3f6fa;--text:#243447;--muted:#718096;--white:#fff}
+    *{box-sizing:border-box} body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text)}
+    .topbar{background:var(--navy);color:white;padding:17px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px}
+    .brand{font-weight:700;font-size:19px}.brand span{color:#f0c66b}.topbar a{color:white;text-decoration:none;border:1px solid #ffffff55;padding:9px 13px;border-radius:9px;font-size:13px}
+    .wrap{max-width:1120px;margin:28px auto;padding:0 18px}.welcome{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px}
+    h1{font-size:25px;margin:0 0 7px;color:var(--navy)}.sub{color:var(--muted);font-size:14px}
+    .avatar{width:52px;height:52px;border-radius:50%;background:#dceaf7;color:var(--blue);display:grid;place-items:center;font-size:22px;font-weight:bold}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:22px 0}
+    .card{background:white;border-radius:15px;padding:19px;box-shadow:0 5px 18px #18324a0b;border:1px solid #e8edf3}
+    .stat-label{color:var(--muted);font-size:13px}.stat-value{font-size:27px;font-weight:700;color:var(--navy);margin-top:9px}
+    .section-title{font-size:19px;color:var(--navy);margin:28px 0 14px}
+    .courses{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+    .course-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.course-icon{width:43px;height:43px;border-radius:12px;background:#e8f2fb;display:grid;place-items:center;font-size:21px}
+    .course h3{font-size:16px;margin:0 0 6px}.course small{color:var(--muted)}
+    .progress-row{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin:17px 0 8px}
+    .track{height:8px;background:#e9eef4;border-radius:20px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,var(--blue),#53a5dc);border-radius:20px}
+    .btn{display:inline-block;margin-top:16px;background:var(--blue);color:white;text-decoration:none;padding:10px 15px;border-radius:9px;font-size:13px}
+    .lower{display:grid;grid-template-columns:1.2fr .8fr;gap:15px}.item{padding:12px 0;border-bottom:1px solid #edf1f5;font-size:14px}.item:last-child{border:0}
+    .tag{color:#9a6b13;background:#fff4d9;padding:5px 9px;border-radius:20px;font-size:11px}
+    footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 12px}
+    @media(max-width:700px){.stats{grid-template-columns:1fr}.courses,.lower{grid-template-columns:1fr}.welcome{align-items:flex-start}h1{font-size:21px}.topbar{padding:14px 5%}.brand{font-size:16px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">مؤسسة <span>سقراط</span> التعليمية</div>
+    <a href="index.html">العودة إلى الموقع الرئيسي</a>
+  </header>
+  <main class="wrap">
+    <section class="welcome">
+      <div><h1>مرحباً بك في لوحة المتعلم</h1><div class="sub">تابع مسارك التعليمي وتعرّف على مستوى تقدمك.</div></div>
+      <div class="avatar" aria-label="صورة رمزية للمتعلم">م</div>
+    </section>
+
+    <section class="stats" aria-label="ملخص التعلم">
+      <div class="card"><div class="stat-label">الدورات المسجل بها</div><div class="stat-value">2</div></div>
+      <div class="card"><div class="stat-label">الدروس المكتملة</div><div class="stat-value">8</div></div>
+      <div class="card"><div class="stat-label">نسبة التقدم العامة</div><div class="stat-value">40%</div></div>
+    </section>
+
+    <h2 class="section-title">دوراتي التعليمية</h2>
+    <section class="courses">
+      <article class="card course">
+        <div class="course-head"><div><h3>أساسيات البرمجة</h3><small>مسار تأسيسي · 12 درساً</small></div><div class="course-icon">💻</div></div>
+        <div class="progress-row"><span>التقدم في الدورة</span><strong>60%</strong></div><div class="track"><div class="fill" style="width:60%"></div></div>
+        <a class="btn" href="course.html?course=programming">متابعة الدورة</a>
+      </article>
+      <article class="card course">
+        <div class="course-head"><div><h3>تصميم UX/UI</h3><small>مسار تطبيقي · 10 دروس</small></div><div class="course-icon">🎨</div></div>
+        <div class="progress-row"><span>التقدم في الدورة</span><strong>20%</strong></div><div class="track"><div class="fill" style="width:20%"></div></div>
+        <a class="btn" href="course.html?course=uxui">متابعة الدورة</a>
+      </article>
+    </section>
+
+    <section class="lower">
+      <div>
+        <h2 class="section-title">آخر نشاط تعليمي</h2>
+        <div class="card">
+          <div class="item">أكملت درس: مقدمة في البرمجة <span class="tag">مكتمل</span></div>
+          <div class="item">بدأت مسار تصميم UX/UI <span class="tag">قيد التعلم</span></div>
+          <div class="item">إنجازك القادم: إكمال الوحدة الأولى</div>
+        </div>
+      </div>
+      <div>
+        <h2 class="section-title">الشهادات والإنجازات</h2>
+        <div class="card">
+          <div class="item">🏅 لا توجد شهادات بعد</div>
+          <div class="item">واصل التعلم لتحصل على أول شهادة.</div>
+          <a class="btn" href="index.html#courses">استكشف المسارات</a>
+        </div>
+      </div>
+    </section>
+    <p class="sub" style="margin-top:22px">تنبيه: هذه واجهة تجريبية للتصميم فقط. الأرقام والتقدم المعروضان أمثلة، ولا يتم حفظها أو ربطها بحساب حقيقي حالياً.</p>
+  </main>
+  <footer>© مؤسسة سقراط التعليمية — جميع الحقوق محفوظة</footer>
+</body>
+</html>
