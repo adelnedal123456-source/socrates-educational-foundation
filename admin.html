@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة الإدارة | مؤسسة سقراط التعليمية</title>
+<style>
+:root{--navy:#102a43;--blue:#1769aa;--gold:#d6a84f;--bg:#f3f6fa;--ink:#243447;--muted:#718096;--line:#e7edf3;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Tahoma,Arial,sans-serif;color:var(--ink)}
+header{background:var(--navy);color:#fff;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-size:18px;font-weight:bold}.brand span{color:#f0c66b}header a{color:#fff;text-decoration:none;border:1px solid #ffffff55;padding:8px 12px;border-radius:9px;font-size:12px}
+.layout{max-width:1180px;margin:25px auto;padding:0 18px;display:grid;grid-template-columns:220px 1fr;gap:18px}
+aside,.panel,.stat{background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 5px 18px #18324a09}
+aside{padding:17px;height:max-content}.admin-label{font-size:11px;color:var(--muted);margin:3px 8px 12px}
+nav a{display:block;text-decoration:none;color:#526a7e;padding:11px 12px;border-radius:9px;font-size:13px;margin:4px 0}
+nav a.active,nav a:hover{background:#eaf4fb;color:var(--blue);font-weight:bold}
+main{min-width:0}.heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+h1{font-size:24px;color:var(--navy);margin:0 0 5px}.muted{color:var(--muted);font-size:12px}
+.admin-chip{background:#fff3d8;color:#92691b;border-radius:30px;padding:7px 11px;font-size:11px;font-weight:bold}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:17px}
+.stat{padding:17px}.stat-label{font-size:12px;color:var(--muted)}.number{font-size:27px;color:var(--navy);font-weight:bold;margin-top:7px}.trend{font-size:10px;color:#17845c;margin-top:5px}
+.grid{display:grid;grid-template-columns:1.15fr .85fr;gap:14px}.panel{padding:18px;margin-bottom:14px}
+.panel h2{font-size:16px;color:var(--navy);margin:0 0 14px}
+table{width:100%;border-collapse:collapse;font-size:12px}th{text-align:right;color:var(--muted);font-weight:bold;background:#f7f9fb}td,th{padding:12px 9px;border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:0}
+.status{display:inline-block;padding:4px 8px;border-radius:20px;font-size:10px;background:#e6f6ee;color:#18794e}.status.pending{background:#fff3d8;color:#946b1b}
+.activity{padding:11px 0;border-bottom:1px solid var(--line);font-size:12px}.activity:last-child{border:0}.activity small{display:block;color:var(--muted);margin-top:4px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.action{border:1px solid var(--line);background:#f8fbfd;color:var(--blue);border-radius:10px;padding:12px 8px;text-align:center;font-size:12px;font-weight:bold;cursor:pointer}
+.notice{background:#fff8e8;border:1px solid #f3e1b6;color:#765b20;padding:12px;border-radius:10px;font-size:11px;line-height:1.8;margin-top:14px}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:20px}
+@media(max-width:850px){.layout{grid-template-columns:1fr}aside{padding:10px}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}nav a{text-align:center;padding:9px 5px;font-size:11px}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){header{padding:13px 4%}.brand{font-size:15px}header a{font-size:10px;padding:7px 9px}.heading{align-items:flex-start;flex-direction:column}h1{font-size:21px}.grid{grid-template-columns:1fr}.panel{padding:13px;overflow-x:auto}table{min-width:440px}.stat{padding:14px}.number{font-size:23px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">مؤسسة <span>سقراط</span> التعليمية | الإدارة</div>
+  <a href="index.html">العودة إلى الموقع</a>
+</header>
+<div class="layout">
+  <aside>
+    <div class="admin-label">القائمة الرئيسية</div>
+    <nav>
+      <a class="active" href="#overview">نظرة عامة</a>
+      <a href="#students">الطلاب</a>
+      <a href="#courses">الدورات</a>
+      <a href="#activity">النشاطات</a>
+      <a href="#settings">الإعدادات</a>
+    </nav>
+  </aside>
+  <main>
+    <div class="heading" id="overview">
+      <div><h1>لوحة الإدارة</h1><div class="muted">مرحباً بك في مركز إدارة مؤسسة سقراط التعليمية.</div></div>
+      <span class="admin-chip">واجهة إدارية تجريبية</span>
+    </div>
+    <section class="stats">
+      <div class="stat"><div class="stat-label">إجمالي الطلاب</div><div class="number">128</div><div class="trend">↑ بيانات توضيحية</div></div>
+      <div class="stat"><div class="stat-label">الدورات المنشورة</div><div class="number">6</div><div class="trend">المسارات الحالية</div></div>
+      <div class="stat"><div class="stat-label">طلبات التسجيل</div><div class="number">14</div><div class="trend">تحتاج إلى مراجعة</div></div>
+      <div class="stat"><div class="stat-label">الشهادات الصادرة</div><div class="number">32</div><div class="trend">بيانات توضيحية</div></div>
+    </section>
+    <div class="grid">
+      <section class="panel" id="courses">
+        <h2>إدارة الدورات التعليمية</h2>
+        <table>
+          <thead><tr><th>اسم المسار</th><th>عدد الطلاب</th><th>الحالة</th></tr></thead>
+          <tbody>
+            <tr><td>أساسيات البرمجة</td><td>42</td><td><span class="status">منشور</span></td></tr>
+            <tr><td>تصميم UX/UI</td><td>28</td><td><span class="status">منشور</span></td></tr>
+            <tr><td>المهارات الرقمية</td><td>19</td><td><span class="status">منشور</span></td></tr>
+            <tr><td>التفكير النقدي</td><td>15</td><td><span class="status pending">قيد المراجعة</span></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="panel" id="activity">
+        <h2>أحدث النشاطات</h2>
+        <div class="activity">تسجيل متعلم جديد<small>منذ 20 دقيقة · مثال تجريبي</small></div>
+        <div class="activity">إضافة دورة تصميم UX/UI<small>أمس · مثال تجريبي</small></div>
+        <div class="activity">إكمال درس في أساسيات البرمجة<small>أمس · مثال تجريبي</small></div>
+      </section>
+    </div>
+    <div class="grid">
+      <section class="panel" id="students">
+        <h2>إدارة المتعلمين</h2>
+        <div class="actions">
+          <button class="action" type="button" onclick="demo('إضافة متعلم')">＋ إضافة متعلم</button>
+          <button class="action" type="button" onclick="demo('عرض قائمة المتعلمين')">☷ قائمة المتعلمين</button>
+          <button class="action" type="button" onclick="demo('طلبات التسجيل')">◷ طلبات التسجيل</button>
+          <button class="action" type="button" onclick="demo('إدارة الشهادات')">🏅 الشهادات</button>
+        </div>
+      </section>
+      <section class="panel" id="settings">
+        <h2>إجراءات سريعة</h2>
+        <div class="actions">
+          <button class="action" type="button" onclick="demo('إنشاء دورة')">＋ إنشاء دورة</button>
+          <button class="action" type="button" onclick="demo('إضافة محتوى تعليمي')">▤ إضافة محتوى</button>
+        </div>
+        <div class="notice">تنبيه: هذه لوحة تصميم أولية. الأرقام والأسماء أمثلة فقط، والأزرار تعرض تنبيهات تجريبية. لا توجد حالياً قاعدة بيانات أو صلاحيات دخول إدارية فعلية.</div>
+      </section>
+    </div>
+  </main>
+</div>
+<footer>© 2026 مؤسسة سقراط التعليمية — لوحة الإدارة</footer>
+<script>
+function demo(action){alert(action+' — هذه وظيفة تجريبية، وسيتم تفعيلها بعد ربط قاعدة البيانات ونظام الصلاحيات.');}
+</script>
+</body>
+</html>
